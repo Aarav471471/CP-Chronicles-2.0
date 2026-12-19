@@ -76,6 +76,7 @@ Add your details below in the exact format shown in the example comment before o
 | Pratham Jotangiya | pratham-cps | IIIT Allahabad |
 | Vishvendra singh | vishvendrasingh-maker | IIIT Allahabad |
 | Yug Patni | yugpatni2612-bit | IIIT Allahabad |
+| Prakhar Gupta | prakhar81980 | IIIT Allahabad |
 | Yug Singh | yugkartik007 | MNNIT Allahabad |
 | Shivansh Singh | 0x-code-ss | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
