@@ -79,5 +79,6 @@ Add your details below in the exact format shown in the example comment before o
 | Prakhar Gupta | prakhar81980 | IIIT Allahabad |
 | Yug Singh | yugkartik007 | MNNIT Allahabad |
 | Shivansh Singh | 0x-code-ss | IIIT Allahabad |
+| Chaitali Singh | Chaitali-24csu246 | The NorthCap University | 
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
