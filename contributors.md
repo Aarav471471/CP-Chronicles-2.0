@@ -76,5 +76,6 @@ Add your details below in the exact format shown in the example comment before o
 | Pratham Jotangiya | pratham-cps | IIIT Allahabad |
 | Vishvendra singh | vishvendrasingh-maker | IIIT Allahabad |
 | Yug Patni | yugpatni2612-bit | IIIT Allahabad |
+| Prakhar Gupta | prakhar81980 | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
