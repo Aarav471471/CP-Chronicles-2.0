@@ -82,5 +82,6 @@ Add your details below in the exact format shown in the example comment before o
 | Chaitali Singh | Chaitali-24csu246 | The NorthCap University | 
 | Vaani Somani | iit2025017-ux | IIIT Allahabad |
 | Chithra582 | 24CS0160 | CIT Chennai |
+| Sameer Pinjari | samalpha4 | IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
