@@ -84,6 +84,7 @@ Add your details below in the exact format shown in the example comment before o
 | Chithra582 | 24CS0160 | CIT Chennai |
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
+| Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
 | Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
