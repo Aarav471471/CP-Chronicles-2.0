@@ -85,5 +85,8 @@ Add your details below in the exact format shown in the example comment before o
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
 | Riddhi Lahoti | riddhilahoti-12 | KLH University , Hyderabad |
+| Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
+| Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
+| Dishan Mohil | DishanMohil |IIIT Allahabad |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
