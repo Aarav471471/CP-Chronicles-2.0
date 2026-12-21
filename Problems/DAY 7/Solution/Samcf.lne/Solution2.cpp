@@ -15,6 +15,7 @@ but in this case x can match with the starting elements
 so , we think of forming a sequence which would have its last elemtent as largest
 we can think of 1,2,3,...,n-3, 2^24,2^25,x^2^24^2^25,
 since 2^24 xor 2^25 will always be the greatest, this seqence satisfies
+Time complexity: O(n)
 */
 #include<bits/stdc++.h>
 using namespace std;
