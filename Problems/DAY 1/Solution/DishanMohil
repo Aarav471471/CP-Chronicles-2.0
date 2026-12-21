@@ -1,0 +1,64 @@
+#include <iostream>
+using namespace std;
+
+void solve() {
+    int n;
+    cin >> n;
+    int a[n],b[n],c[n];
+    bool used[n+1] = {};
+    for (int i = 0; i < n; i++) 
+        cin >> a[i];
+    for (int i = 0; i < n; i++) 
+        cin >> b[i];
+    if (n == 2) {
+        cout << "IMPOSSIBLE\n";
+        return;
+    }
+    int ptr = 1;
+    for (int i = 0; i < n; i++) {
+        while (ptr <= n && used[ptr]) ptr++;
+        int sel = -1;
+        for (int val = ptr; val <= n; val++) {
+            if (!used[val] && val != a[i] && val != b[i]) {
+                sel = val;
+                break;
+            }
+        }
+        if (sel != -1) {
+            c[i] = sel;
+            used[sel] = true;
+        } else {
+            int rem = ptr;
+            c[i] = rem;
+            used[rem] = true;
+            for (int j = 0; j < i; j++) {
+                if (c[j] != a[i] && c[j] != b[i] && c[i] != a[j] && c[i] != b[j]) {
+                    int temp = c[i];
+                    c[i] = c[j];
+                    c[j] = temp;
+                    break;
+                }
+            }
+        }
+    }
+    for (int i = 0; i < n; i++)
+        cout << c[i] << " ";
+    cout << '\n' ;
+}
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    solve();
+    return 0;
+}
+
+/*
+ * Approach:
+ * If n == 2, no valid third permutation exists because a[i] and b[i] already use both numbers {1, 2} at each position, so print IMPOSSIBLE.
+ * For n >= 3, track used values with a plain boolean array and maintain a pointer ptr to the smallest unused number from 1 to n.
+ * At each index i, scan upward from ptr for the smallest unused number not equal to a[i] or b[i]. If none exists (which can only happen in the last 1-2 positions), assign any remaining unused number to c[i] and swap it with an earlier valid position j < i where c[j] != a[i], c[j] != b[i], c[i] != a[j], and c[i] != b[j].
+ *
+ * Time Complexity: O(n)
+ * Space Complexity: O(n)
+ */
