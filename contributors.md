@@ -84,5 +84,4 @@ Add your details below in the exact format shown in the example comment before o
 | Chithra582 | 24CS0160 | CIT Chennai |
 | Sameer Pinjari | samalpha4 | IIIT Allahabad |
 | Raghul Jaganathan | raghul-2403 | R.M.K. College of Engineering and Technology |
-<!-- ADD ABOVE THIS -->
-<!-- example | Your Name | your-github-username | Your College Name | -->
+| Samruddhi Bhingardeve | bhingardevesamruddhi-svg | IIITDM Jabalpur |
