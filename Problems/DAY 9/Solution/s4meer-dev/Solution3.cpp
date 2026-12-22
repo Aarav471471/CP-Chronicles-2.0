@@ -1,17 +1,3 @@
-// Problem: AtCoder ABC137 E - Coins Respawn
-//
-// Approach:
-// Since paying P coins per minute on a walk of T edges subtracts T * P from the
-// total coins collected, replace each edge's gain C_i with net weight C_i - P.
-// Use Bellman-Ford from vertex 1 for N - 1 passes to find the maximum net score
-// to each vertex, and BFS from vertex N on the reversed graph to find vertices
-// that can reach N. If any vertex v reachable from 1 and able to reach N still
-// improves on the N-th pass, a positive cycle exists so output -1; otherwise
-// output max(0LL, dist[N]).
-//
-// Time Complexity: O(N * M)
-// Space Complexity: O(N + M)
-
 #include <algorithm>
 #include <iostream>
 #include <queue>
