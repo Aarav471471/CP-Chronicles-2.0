@@ -1,15 +1,3 @@
-// Problem: CSES 1673 - High Score
-//
-// Approach:
-// Run Bellman-Ford from room 1 for n - 1 passes to find the maximum score
-// to every reachable room. In parallel, run a BFS from room n on the reversed
-// graph to know which rooms can reach n. On the n-th relaxation pass, if any
-// reachable room v still improves and can reach n, a positive cycle lies on
-// some 1 -> n walk, so the answer is -1; otherwise print dist[n].
-//
-// Time Complexity: O(n * m)
-// Space Complexity: O(n + m)
-
 #include <iostream>
 #include <queue>
 #include <vector>
