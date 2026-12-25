@@ -89,5 +89,6 @@ Add your details below in the exact format shown in the example comment before o
 | Shreya Rishishwar | shreyagitctrl | IIIT Allahabad |
 | Dishan Mohil | DishanMohil |IIIT Allahabad |
 | Neer Patel | neerpatel2255 | VIT Chennai |
+| Sameer | s4meer-dev | KLH University |
 <!-- ADD ABOVE THIS -->
 <!-- example | Your Name | your-github-username | Your College Name | -->
